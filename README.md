@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mahmoud Elshaer! 👋
 
-<!--
-**Mahmoud-Elshaer-10/Mahmoud-Elshaer-10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **ASP.NET Developer** based in Tanta, Egypt, passionate about building robust applications with **C#**, **.NET**, **SQL Server**, and **WinForms**. Transitioning from Emirates Airline to tech, I focus on creating efficient, user-friendly solutions.
 
-Here are some ideas to get you started:
+## 🚀 My Projects
+- [**BankSystem**](https://github.com/Mahmoud-Elshaer-10/BankSystem): C# banking app with ASP.NET Core API, SQL Server, and WinForms for client, account, and transaction management.
+- [**Pizza Project**](https://github.com/Mahmoud-Elshaer-10/Pizza-Project): C# WinForms app for pizza ordering with real-time price updates.
+- [**Traffic Light Simulator**](https://github.com/Mahmoud-Elshaer-10/Traffic-Light-Simulator): C# WinForms traffic light simulator with customizable timings.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- **Languages**: C#, SQL
+- **Frameworks**: .NET, ASP.NET Core, WinForms
+- **Tools**: SQL Server, Visual Studio, Git
+
+## 📫 Connect
+- [LinkedIn](https://linkedin.com/in/mahmoud-elshaer-b09b9a1a3)
+- Email: mahmoudelshaer.dev@gmail.com
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mahmoud-Elshaer-10&show_icons=true&theme=radical)
