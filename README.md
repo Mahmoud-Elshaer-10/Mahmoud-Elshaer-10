@@ -1,19 +1,30 @@
-# Hi, I'm Mahmoud Elshaer! 👋
+# Full-Stack .NET Developer
 
-Aspiring **ASP.NET Developer** based in Tanta, Egypt, passionate about building robust applications with **C#**, **.NET**, **SQL Server**, and **WinForms**. Transitioning from Emirates Airline to tech, I focus on creating efficient, user-friendly solutions.
+I’m Mahmoud Elshaer. I build **ASP.NET Core** APIs in **C#**, design queries for **SQL Server**, and develop user interfaces with **React and TypeScript**.
 
-## 🚀 My Projects
-- [**BankSystem**](https://github.com/Mahmoud-Elshaer-10/BankSystem): C# banking app with ASP.NET Core API, SQL Server, and WinForms for client, account, and transaction management.
-- [**Pizza Project**](https://github.com/Mahmoud-Elshaer-10/Pizza-Project): C# WinForms app for pizza ordering with real-time price updates.
-- [**Traffic Light Simulator**](https://github.com/Mahmoud-Elshaer-10/Traffic-Light-Simulator): C# WinForms traffic light simulator with customizable timings.
+## Selected projects
 
-## 🛠️ Skills
-- **Languages**: C#, SQL
-- **Frameworks**: .NET, ASP.NET Core, WinForms
-- **Tools**: SQL Server, Visual Studio, Git
+### [BankSystem](https://github.com/Mahmoud-Elshaer-10/BankSystem)
 
-## 📫 Connect
-- [LinkedIn](https://linkedin.com/in/mahmoud-elshaer-b09b9a1a3)
-- Email: mahmoudelshaer.dev@gmail.com
+I built a banking application with an ASP.NET Core REST API and a WinForms client. In a SQL Server Management Studio test, my stored procedure retrieved 200 transactions in about **8 ms**, **46% faster** than the equivalent ad hoc query.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mahmoud-Elshaer-10&show_icons=true&theme=radical)
+### [EcomExperts Bundle Builder](https://github.com/Mahmoud-Elshaer-10/ecomexperts-bundle-builder)
+
+I built a four-step React and TypeScript prototype for configuring a home security system. Editing quantities in either the builder or the summary keeps both views in sync and recalculates one-time and monthly costs. GitHub Actions runs type checks, unit tests and Playwright browser tests.
+
+## Open source
+
+### [Warp Explorer URI Fix](https://github.com/Mahmoud-Elshaer-10/warp-explorer-uri-fix)
+
+I found that Warp could open the wrong folder because paths like `C# Pro` reached it without URI encoding. I [documented the cause in Warp issue #9844](https://github.com/warpdotdev/warp/issues/9844#issuecomment-8001455051) and published an unofficial, MIT-licensed workaround that encodes the folder path.
+
+I added automated tests for URI handling and setup, then manually verified all four Explorer actions and full rollback in Windows Sandbox.
+
+## Technical skills
+
+- **Backend** · C#, .NET, ASP.NET Core, REST APIs, Entity Framework Core, LINQ
+- **Data** · SQL Server, T-SQL, PostgreSQL, Supabase
+- **Frontend** · React, TypeScript, JavaScript, HTML, CSS
+- **Testing and tools** · Git, GitHub Actions, Playwright, PowerShell
+
+[LinkedIn](https://linkedin.com/in/mahmoud-elshaer-b09b9a1a3) · [Email me](mailto:mahmoudelshaer.dev@gmail.com)
