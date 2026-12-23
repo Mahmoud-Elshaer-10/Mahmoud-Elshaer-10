@@ -24,7 +24,7 @@ I added automated tests for URI handling and setup, then manually verified all f
 
 - **Backend** · C#, .NET, ASP.NET Core, REST APIs, Entity Framework Core, LINQ
 - **Data** · SQL Server, T-SQL, PostgreSQL, Supabase
-- **Frontend** · React, TypeScript, JavaScript, HTML, CSS
+- **Frontend** · React, Next.js, TypeScript, JavaScript, HTML, CSS
 - **Testing and tools** · Git, GitHub Actions, Playwright, PowerShell
 
 [LinkedIn](https://linkedin.com/in/mahmoud-elshaer-b09b9a1a3) · [Email me](mailto:mahmoudelshaer.dev@gmail.com)
